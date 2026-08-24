@@ -686,14 +686,17 @@ body {
 .link-card:nth-child(3) {
   animation: fadeUp 0.5s 0.4s ease both;
 }
-.bento-item:nth-child(1), .bento-item:nth-child(2) {
+.link-card:nth-child(4) {
   animation: fadeUp 0.5s 0.5s ease both;
 }
-.bento-item:nth-child(3) {
+.bento-item:nth-child(1), .bento-item:nth-child(2) {
   animation: fadeUp 0.5s 0.6s ease both;
 }
-.footer {
+.bento-item:nth-child(3) {
   animation: fadeUp 0.5s 0.7s ease both;
+}
+.footer {
+  animation: fadeUp 0.5s 0.8s ease both;
 }
 
 
